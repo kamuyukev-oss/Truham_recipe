@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamu Recipes</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <style>
+        :root {
+            --kenyan-green: #006600;
+            --kenyan-red: #bb0000;
+            --main-dark: #212529;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            border-bottom: 4px solid var(--kenyan-red);
+        }
+
+        /* Hero Carousel with Background Images */
+        .hero-carousel .carousel-item {
+            height: 70vh;
+            min-height: 400px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.5);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .card {
+            transition: transform 0.2s;
+            border: none;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card-header {
+            background-color: var(--kenyan-green);
+            color: white;
+        }
+
+        hr {
+            border-top: 3px solid var(--kenyan-green);
+            opacity: 1;
+            margin: 3rem 0;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-success">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">Tamu Recipes</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+                <div class="collapse navbar-collapse" id="navbarcollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link active" href="index.html">Home</a>
+                        <a class="nav-link" href="occasions.html">Occasions & Servings</a>
+                        <a class="nav-link" href="about.html">About</a>
+                    </div>
+                </div>
+            </div>
+    </nav>
+
+    <header id="mainHero" class="carousel slide hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('images/hero1.webp');">
+                <div class="hero-overlay">
+                    <div class="container">
+                        <h1 class="display-3 fw-bold">Taste the Heart of Kenya 🇰🇪</h1>
+                        <p class="lead">Discover authentic Kenyan recipes made with love, culture, and tradition.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('images/hero2.webp');">
+                <div class="hero-overlay">
+                    <div class="container">
+                        <h1 class="display-3 fw-bold">From Coast to Highlands</h1>
+                        <p class="lead">Exploring the rich diversity of Kenyan flavors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainHero" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainHero" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </header>
+
+    <div class="container-fluid px-4">
+        <section class="container my-5">
+            <h2 class="text-center mb-4">📖 New Cookbook by Chef Kev</h2>
+            <div id="bookCarousel" class="carousel slide bg-white shadow p-4 rounded" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+                    <div class="carousel-item active p-4">
+                        <h3>Tamu Recipes: Taste of Home</h3>
+                        <p>A collection of traditional Kenyan meals inspired by family kitchens.</p>
+                        <strong>Released: January 2026</strong>
+                    </div>
+                    <div class="carousel-item p-4">
+                        <h3>Cooking with Culture</h3>
+                        <p>Every recipe tells a Kenyan story.</p>
+                        <strong>By Chef Kev 🇰🇪</strong>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#bookCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#bookCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+                </button>
+            </div>
+        </section>
+        <!--Section 1  -->
+        <section class="row">
+            <!-- First child -->
+            <h2>Popular Kenyan Dishes</h2>
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- The header -->
+                    <div class="card-header">
+                        <h6>Nyama Choma</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/nyama choma.png" alt="Nyama Choma" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Kenyas favorite grilled dish.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of first child -->
+            <!-- Second Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Ugali and Sukuma Wiki</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/Sukuma-Wiki-3.jpg" alt="Ugali Sukuma" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A classic staple at home.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of second child -->
+            <!-- Third Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Pilau</h6>
+                    </div>
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <img src="images/pillau2.jpg" alt="Pilau" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Aromatic rice cooked with spices.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of third child -->
+            <!-- Fourth child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- card header -->
+                    <div class="card-header">
+                        <h6>Chapati</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/Chapati.webp" alt="Chapati" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Soft, layered flatbread</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of fourth child -->
+        </section>
+        <!-- End of section 3 -->
+        <hr>
+        <h2>Coastal and Street Food Favourites</h2>
+        <!-- Section 2 -->
+        <section class="row">
+            <!-- First child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- The header -->
+                    <div class="card-header">
+                        <h6>Mahamri</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/Mahamri.jpg" alt="Mahamri" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Sweet Swahili doughnuts.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of first child -->
+            <!-- Second Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Viazi Karai</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/viazi Karai.jpg" alt="Viazi Karai" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Crispy, spicy battered potatoes.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of second child -->
+            <!-- Third Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Smokie Pasua</h6>
+                    </div>
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <img src="images/Smokie.jpg" alt="Smokie Pasua" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A popular Kenyan Street Food.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of third child -->
+            <!-- Fourth child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- card header -->
+                    <div class="card-header">
+                        <h6>Coconut fish curry</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/coconut fish.jpg" alt="Coconut fish Curry" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Rich coastal seafood dish.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of fourth child -->
+        </section>
+        <hr>
+        <h2>Healthy & Traditional Meals</h2>
+        <!-- Section 3 -->
+        <section class="row">
+            <!-- First child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- The header -->
+                    <div class="card-header">
+                        <h6>Githeri</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/Githeri.jpeg" alt="Githeri" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A nutritious mix of maize and beans.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of first child -->
+            <!-- Second Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Arrowroots</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/arrowroot.jpg" alt="Arrowroots" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Healthy and filling traditional food.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of second child -->
+            <!-- Third Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Pumpkin leaves stew</h6>
+                    </div>
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <img src="images/pumpkin.jpg" alt="Pumpkin Leaves Stew" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Healthy leafy vegetable dish.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of third child -->
+            <!-- Fourth child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- card header -->
+                    <div class="card-header">
+                        <h6>Boiled Green Bananas</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/boiled.jpg" alt="Boiled Green bananas" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Common highland traditional dish.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of fourth child -->
+        </section>
+        <hr>
+        <h2>Kenyan Snacks & Desserts</h2>
+        <!-- Section 4 -->
+        <section class="row">
+            <!-- First child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- The header -->
+                    <div class="card-header">
+                        <h6>Kenyan Chevda</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/Chevda.webp" alt="Kenyan Chevda" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A vast variety of tastes.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of first child -->
+            <!-- Second Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Roasted Groundnuts</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/roasted.webp" alt="Roasted Groundnuts" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>Simple and Crunchy Snack.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of second child -->
+            <!-- Third Child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- Card header -->
+                    <div class="card-header">
+                        <h6>Sweet Potato Fries</h6>
+                    </div>
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <img src="images/sweet-potato-fries.jpg" alt="Sweet Potato Fries" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A nourishing and naturally dish.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of third child -->
+            <!-- Fourth child -->
+            <div class="col-md-3 text-center">
+                <div class="card shadow">
+                    <!-- card header -->
+                    <div class="card-header">
+                        <h6>Boiled Maize</h6>
+                    </div>
+                    <!-- Card body -->
+                    <div class="card-body">
+                        <img src="images/boiled maize.webp" alt="Boiled Maize" width="100%" height="300px">
+                    </div>
+                    <!-- Card footer -->
+                    <div class="card-footer">
+                        <p>A snack for any time. </p>
+                    </div>
+                </div>
+            </div>
+            <!-- End of fourth child -->
+        </section>
+    </div>
+    <footer class="bg-dark p-2 text-center text-light">
+        <h5 class="mb-l">&copy; 2026, Tamu Recipes All rights reserved.</h5>
+        <h5 class="mb-0">Celebrating Kenyan food & Culture.</h5>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

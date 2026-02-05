@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About - Tamu Recipes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <style>
+        :root {
+            --kenyan-green: #006600;
+            --kenyan-red: #bb0000;
+            --main-dark: #212529;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            border-bottom: 4px solid var(--kenyan-red);
+        }
+
+        /* Hero Carousel with Background Images */
+        .hero-carousel .carousel-item {
+            height: 70vh;
+            min-height: 400px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.5);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .card {
+            transition: transform 0.2s;
+            border: none;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card-header {
+            background-color: var(--kenyan-green);
+            color: white;
+        }
+
+        hr {
+            border-top: 3px solid var(--kenyan-green);
+            opacity: 1;
+            margin: 3rem 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-success">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">Tamu Recipes</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+                <div class="collapse navbar-collapse" id="navbarcollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link active" href="index.html">Home</a>
+                        <a class="nav-link" href="occasions.html">Occasions & Servings</a>
+                        <a class="nav-link" href="about.html">About</a>
+                    </div>
+                </div>
+            </div>
+    </nav>
+
+    <header class="bg-light text-center p-5">
+        <h1 class="fw-bold">Meet Chef Kev 🇰🇪</h1>
+    </header>
+
+    <section class="container my-5">
+        <p class="lead">
+            Chef Kev is a passionate Kenyan chef inspired by home kitchens, roadside eateries,
+            and coastal flavours. Growing up surrounded by food traditions, he believes every
+            meal carries a story.
+        </p>
+
+        <p>
+            Tamu Recipes was created to preserve Kenyan food culture while presenting it in
+            exciting, modern ways. From smoky nyama choma to comforting githeri, Chef Kev’s
+            mission is simple; keep Kenyan food alive and loved.
+        </p>
+    </section>
+    <section class="row bg-success p-2">
+        <!-- First Child -->
+        <div class="col-md-6">
+            <h4 class="text-center text-light">Contact Us</h4><br>
+            <form action="">
+                <input type="email" placeholder="Enter your Email" class="form-control"><br>
+                <textarea name="" id="" placeholder="Leave your Comment" class="form-control" rows="7"></textarea><br>
+                <input type="Submit" name="" id="" value="Send Message" class="btn btn-outline-danger">
+            </form>
+        </div>
+        <!-- End of First child -->
+        <!-- Second Child -->
+        <div class="col-md-6 text-light">
+            <h4 class="text-center">Stay Connected</h4>
+            <a href="https://www.facebook.com">
+                <img src="images/fb.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com">
+                <img src="images/in.png" alt="instagram">
+            </a>
+            <a href="https://www.x.com">
+                <img src="images/x.png" alt="Twitter/X">
+            </a> <br><br>
+            <p>Reach us on an of our social media handles: @Tamu Recipes. You are always welcome.</p>
+        </div>
+        <!-- End of second child -->
+    </section>
+
+    <footer class="bg-dark text-light text-center p-3">
+        <p class="mb-0">Tamu Recipes © 2026</p>
+    </footer>
+
+</body>
+
+</html>
